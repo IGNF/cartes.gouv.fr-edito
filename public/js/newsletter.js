@@ -26,6 +26,7 @@ let sendSubscribeForm = function() {
         document.title = "S’inscrire à notre lettre d’information | cartes.gouv.fr"
     } else {
         document.title = "Erreur - S’inscrire à notre lettre d’information | cartes.gouv.fr"
+        document.getElementById("subscription-form").querySelector(".fr-input-group--error input").focus();
     }
 };
 
