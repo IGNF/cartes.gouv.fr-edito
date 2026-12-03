@@ -99,7 +99,7 @@ function fetchAndInsert(path) {
 
             if (label && label !== "Actualités") {
                 updateBreadcrumb(label);
-            } else {
+            } else if(label){
                 h1.outerHTML = "<h1> Actualités <span class='rss-actualites-btn'><a href='/rss/actualites.json' target='_blank' rel='noreferrer' title='Suivre les actualités par RSS - ouvre une nouvelle fenêtre' id='fr-button-:r2m:' class='fr-btn fr-btn--secondary fr-btn--icon-left fr-mb-2w' data-fr-js-button-actionee='true'> Suivre par RSS </a></span></h1>";
                 
             }
@@ -133,12 +133,15 @@ function fetchAndInsert(path) {
 
 if (slug === "" || slug === null) {
     // liste des actualités
-    fetchAndInsert(window.origin + "/files/articles/list/" + page + ".html");
+    //fetchAndInsert(window.origin + "/files/articles/list/" + page + ".html");
+    fetchAndInsert("https://cartes.gouv.fr/files/articles/list/" + page + ".html");
 } else if (slug.startsWith("liste/")) {
     // page tag
     let tag = slug.replace("liste/", "");
-    fetchAndInsert(window.origin + "/files/articles/list/tags/" + tag + "/" + page + ".html");
+    //fetchAndInsert(window.origin + "/files/articles/list/tags/" + tag + "/" + page + ".html");
+    fetchAndInsert("https://cartes.gouv.fr/files/articles/list/tags/" + tag + "/" + page + ".html");
 } else {
     // page article
-    fetchAndInsert(window.origin + "/files/articles/" + slug + ".html");
+    //fetchAndInsert(window.origin + "/files/articles/" + slug + ".html");
+    fetchAndInsert("https://cartes.gouv.fr/files/articles/" + slug + ".html");
 }
