@@ -136,6 +136,10 @@ div.fr-callout__text p {
 }
 
 /* Custom */
+.fr-footer .no-after [target=_blank]:after {
+    display: none;
+}
+
 #header-auth-mobile .login-btn {
     padding-left: 0.5rem;
 }
