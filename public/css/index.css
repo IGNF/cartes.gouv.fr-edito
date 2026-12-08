@@ -136,6 +136,15 @@ div.fr-callout__text p {
 }
 
 /* Custom */
+
+/* Group footer brand logos for vertical alignment */
+.frx-footer__brand-group {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
 #header-auth-mobile .login-btn {
     padding-left: 0.5rem;
 }

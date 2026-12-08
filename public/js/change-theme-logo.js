@@ -5,12 +5,20 @@
     const target = document.documentElement;
 
     const changeLogo = (theme) => {
-        const logo = document.querySelector(".fr-header__operator img");
-        if (logo) {
+        const headerLogo = document.querySelector(".fr-header__operator img");
+        const footerLogo = document.querySelector(".fr-footer__brand .numerique-gouv")
+        if (headerLogo) {
             if (theme === "dark") {
-                logo.srcset = logo.srcset.replace("cartes-gouv-logo.svg", "cartes-gouv-logo-dark.svg");
+                headerLogo.srcset = headerLogo.srcset.replace("cartes-gouv-logo.svg", "cartes-gouv-logo-dark.svg");
             } else {
-                logo.srcset = logo.srcset.replace("cartes-gouv-logo-dark.svg", "cartes-gouv-logo.svg");
+                headerLogo.srcset = headerLogo.srcset.replace("cartes-gouv-logo-dark.svg", "cartes-gouv-logo.svg");
+            }
+        }
+        if (footerLogo) {
+            if (theme === "dark") {
+                footerLogo.srcset = footerLogo.srcset.replace("numerique-gouv-logo.png", "numerique-gouv-logo-dark.png");
+            } else {
+                footerLogo.srcset = footerLogo.srcset.replace("numerique-gouv-logo-dark.png", "numerique-gouv-logo.png");
             }
         }
     };

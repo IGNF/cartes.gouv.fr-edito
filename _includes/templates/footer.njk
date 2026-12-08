@@ -1,14 +1,21 @@
 <footer class="fr-footer" role="contentinfo" id="footer">
     <div class="fr-container">
         <div class="fr-footer__body">
-            <div class="fr-footer__brand fr-enlarge-link">
-                <a href="{{ "/" }}" title="{{ metadata.description }} - {{ metadata.title }}">
-                    <p class="fr-logo">
-                        République
-                        <br />
-                        française
-                    </p>
-                </a>
+            <div class="frx-footer__brand-group">
+                <div class="fr-footer__brand fr-enlarge-link">
+                    <a href="{{ "/" }}" title="{{ metadata.description }} - {{ metadata.title }}">
+                        <p class="fr-logo">
+                            République
+                            <br />
+                            française
+                        </p>
+                    </a>
+                </div>
+                <div class="fr-footer__brand fr-enlarge-link fr-raw-link" style="align-self:center;">
+                    <a href="https://www.numerique.gouv.fr/" target="_blank" title="numerique.gouv.fr - ouvre une nouvelle fenêtre">
+                        <img alt="numerique.gouv.fr" srcset="/img/footer/numerique-gouv-logo.png" style="height: 5.625rem;" class="fr-footer__logo numerique-gouv">
+                    </a>
+                </div>
             </div>
             <div class="fr-footer__content">
                 <p class="fr-footer__content-desc">{{ data.footer_content_description | safe }}</p>
