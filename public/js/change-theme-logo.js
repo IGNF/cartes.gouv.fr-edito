@@ -16,9 +16,9 @@
         }
         if (footerLogo) {
             if (theme === "dark") {
-                footerLogo.srcset = footerLogo.srcset.replace("NUMERIQUE-GOUV_LOGO_PRIMAIRE_RVB.png", "NUMERIQUE-GOUV_LOGO_PRIMAIRE_NEGATIF_RVB.png");
+                footerLogo.srcset = footerLogo.srcset.replace("numerique-gouv-logo.png", "numerique-gouv-logo-dark.png");
             } else {
-                footerLogo.srcset = footerLogo.srcset.replace("NUMERIQUE-GOUV_LOGO_PRIMAIRE_NEGATIF_RVB.png", "NUMERIQUE-GOUV_LOGO_PRIMAIRE_RVB.png");
+                footerLogo.srcset = footerLogo.srcset.replace("numerique-gouv-logo-dark.png", "numerique-gouv-logo.png");
             }
         }
     };
