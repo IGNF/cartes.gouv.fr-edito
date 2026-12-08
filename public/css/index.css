@@ -353,6 +353,17 @@ table {
     color: white;
 }
 
+.rss-actualites-btn {
+    vertical-align: middle;
+    margin-left: 2rem;
+}
+
+@media screen and (max-width: 455px){
+    .rss-actualites-btn {
+        margin-left: 0;
+    }
+}
+
 @keyframes spin {
     from {
         transform:rotate(0deg);
