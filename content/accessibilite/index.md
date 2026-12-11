@@ -1,6 +1,6 @@
 ---
 title: "Accessibilité"
-effectiveTitle: "Accessibilité : non conforme"
+effectiveTitle: "Accessibilité : partiellement conforme"
 layout: layouts/page.njk
 showBreadcrumb: true
 showTitle: true
@@ -11,17 +11,15 @@ slugOverride: accessibilite
 
   L’IGN s’engage à rendre ses sites Internet, intranet, extranet et ses applications mobiles accessibles conformément à l’article 47 de la loi n° 2005-102 du 11 février 2005.
 
-  Les non-conformités énumérées ci-dessous sont en cours de correction et un nouvel audit de contrôle est planifié fin 2026.
-
   ## État de conformité
 
-  Le site cartes.gouv.fr **n’est pas conforme** avec le référentiel général d’amélioration de l’accessibilité (RGAA), version 4.1.2 en raison des non-conformités mentionnées ci-dessous.
+  Le site cartes.gouv.fr **est partiellement conforme** avec le référentiel général d’amélioration de l’accessibilité (RGAA), version 4.1.2 en raison des non-conformités mentionnées ci-dessous.
 
   ## Résultats des tests
   
   L’audit de conformité réalisé par **SMILE (OURI Maroua)** révèle que :
 
-  - **46,77%** des critères du RGAA version 4.1.2 sont respectés
+  - **69,9%** des critères du RGAA version 4.1.2 sont respectés
 
   ## Contenus non accessibles
 
@@ -31,19 +29,14 @@ slugOverride: accessibilite
   - Les principales non-conformités ayant un impact significatif sur les utilisateurs concernent :
       - Images dépourvues d’attribut alt.
       - Images décoratives non correctement ignorées par les technologies d’assistance.
-      - Image nécessitant une description détaillée sans description associée.
-      - Cadres (`iframe`) dépourvus d’attribut title.
+      - L’information est transmise uniquement par la couleur su un bouton, sans alternative textuelle.
       - Contraste insuffisant entre certains textes, composants d’interface et leur arrière-plan.
-      - Lien non fonctionnel et lien vide.
       - Certains composants d’interface riches ne respectent pas les bonnes pratiques d’accessibilité 
 (structuration, navigation, interactions).
       - Certains composants d’interface ne sont pas entièrement utilisables au clavier.
       - Absence de bouton de validation sur certaines zones de filtre.
-      - Messages de statut non restitués aux technologies d’assistance.
-      - Intitulé de la page (`<title>`) peu pertinent sur certaines pages (formulaires, recherche, 
-pagination, etc.).
-      - Code de langue (lang) incorrectement défini (en sur une page en français).
-      - Présence de termes en anglais dans un contenu rédigé en français. 
+      - Message de confirmation ou notification disparaissant automatiquement sans action utilisateur.
+      - Présence de quelques termes en anglais dans un contenu rédigé en français. 
       - Utilisation de certaines balises HTML uniquement à des fins de présentation, au détriment de 
 la sémantique.
       - La structuration des contenus (titres, sous-titres) est incorrecte ou insuffisante, rendant la 
@@ -51,18 +44,8 @@ navigation difficile avec un lecteur d’écran.
       - Structure du document non homogène sur l’ensemble des pages. 
       - Certaines informations deviennent difficilement compréhensibles lorsque les feuilles de style 
 (CSS) sont désactivées.
-      - Indicateur de focus clavier insuffisamment visible sur certains éléments interactifs.
-      - À une largeur d’affichage de 320 px, un défilement horizontal apparaît lors de l’ouverture du 
-menu.
       - En cas d’augmentation des espacements de texte, certains contenus sont tronqués.
-      - Champs de formulaire dépourvus d’étiquette.
-      - Intitulé de certains boutons de formulaire imprécis ou insuffisamment explicite.
-      - Absence de regroupement pour certains champs identiques de formulaire.
-      - Contrôle de saisie inadapté ou incomplet sur certains champs.
-      - Absence d’aide à la saisie (format attendu, exemple, contraintes, etc.) sur certains champs.
-      - L’attribut « autocomplete » est manquant sur un champ de saisie personnel.
-      - Rôles absents ou incorrectement utilisés sur certaines régions de la page.
-      - Absence des liens d’accès rapide au contenu sur le site.
+      - Rôle search appliqué sur un moteur de recherche spécifique.
       - Ordre de tabulation incohérent dans certaines zones de la page.
       - En version réduite (mobile), certaines zones de contenu sont tronquées ou mal affichées.
 
@@ -71,11 +54,12 @@ menu.
   Les exemptions « contenus de tiers »
 
   - Composant « Statut du service »
+  - GéoCaptcha
   - Carte et fonctionnalités associées (infobulles, traçage, affichage des informations, etc.).
 
   ### Établissement de cette déclaration d’accessibilité
 
-  Cette déclaration a été établie le 08/09/2026.
+  Cette déclaration a été établie le 10/12/2026.
 
   ### Technologies utilisées pour la réalisation de cartes.gouv.fr
 
@@ -88,8 +72,8 @@ menu.
 
   Les vérifications de restitution de contenus ont été réalisées sur la base de la combinaison fournie par la base de référence du RGAA, avec les versions suivantes :
 
-  - Agent utilisateur : Firefox
-  - Technologie d’assistance : NVDA
+  - Agent utilisateur : **Firefox**
+  - Technologie d’assistance : **NVDA**
 
   ### Outils pour évaluer l’accessibilité
 
