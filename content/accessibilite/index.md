@@ -29,7 +29,7 @@ slugOverride: accessibilite
   - Les principales non-conformités ayant un impact significatif sur les utilisateurs concernent :
       - Images dépourvues d’attribut alt.
       - Images décoratives non correctement ignorées par les technologies d’assistance.
-      - L’information est transmise uniquement par la couleur su un bouton, sans alternative textuelle.
+      - L’information est transmise uniquement par la couleur sur un bouton, sans alternative textuelle.
       - Contraste insuffisant entre certains textes, composants d’interface et leur arrière-plan.
       - Certains composants d’interface riches ne respectent pas les bonnes pratiques d’accessibilité 
 (structuration, navigation, interactions).
