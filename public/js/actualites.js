@@ -42,14 +42,14 @@ function getDocumentTitle() {
 
     let titre = document.getElementsByTagName("h1")[0].innerText;
 
-    if(titre != "Actualités") {
+    if (titre != "Actualités") {
         documentTitle = titre + " | Actualités";
     } else {
-        if(document.getElementsByClassName("fr-tag--dismiss").length) {
+        if (document.getElementsByClassName("fr-tag--dismiss").length) {
             let tag = document.getElementsByClassName("fr-tag--dismiss")[0].innerText;
-            documentTitle += " (thématique " + tag + ")"; 
+            documentTitle += " (thématique " + tag + ")";
         }
-        if(document.querySelector(".fr-pagination__link[aria-current^='page']")) {
+        if (document.querySelector(".fr-pagination__link[aria-current^='page']")) {
             documentTitle += " - " + document.querySelector(".fr-pagination__link[aria-current^='page']").title;
         }
     }
@@ -92,16 +92,26 @@ function fetchAndInsert(path) {
             // Insère le contenu
             document.getElementById("actualites-container").innerHTML = result;
 
-            // Met à jour le fil d'ariane si le h1 n'est pas "Actualités"
+            // Met à jour le fil d'ariane si le h1 n'est pas "Actualités", ajoute le bouton "Suivre par RSS" si le titre est "Actualités"
             let label = null;
-            const h1 = tmp.querySelector("h1");
+            const h1 = document.querySelector("h1");
             if (h1) label = h1.textContent.trim();
 
             if (label && label !== "Actualités") {
                 updateBreadcrumb(label);
+            } else if (label) {
+                h1.outerHTML = `<div class='fr-grid-row fr-grid-row--middle'>
+                    <div class='fr-col'>
+                        <h1>Actualités</h1>
+                    </div>
+                    <div class='fr-col-auto fr-mb-3w'>
+                        <div>
+                            <a type='button' class='fr-btn fr-btn--sm fr-icon-rss-line fr-btn--icon-left fr-btn--tertiary' href='/rss/actualites.json' title='Suivre les actualités par RSS' data-fr-js-button-actionee="true">Flux RSS</a>
+                        </div>
+                    </div>
+                </div>`;
             }
             updateTitle(getDocumentTitle());
-
         } else {
             // Redirige vers la page d'accueil des actualités si le contenu n'est pas trouvé
             // => Jamais de 404 sur les actus
@@ -118,11 +128,11 @@ function fetchAndInsert(path) {
             }
         }
 
-         //event matomo
-            window._paq.push(["setDocumentTitle", "[Edito] " + getDocumentTitle()]);
-            window._paq.push(["setDoNotTrack", true]);
-            window._paq.push(['trackPageView']);
-            window._paq.push(['enableLinkTracking']);
+        //event matomo
+        window._paq.push(["setDocumentTitle", "[Edito] " + getDocumentTitle()]);
+        window._paq.push(["setDoNotTrack", true]);
+        window._paq.push(["trackPageView"]);
+        window._paq.push(["enableLinkTracking"]);
     });
 }
 
