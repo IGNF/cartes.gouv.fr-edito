@@ -100,8 +100,7 @@ function fetchAndInsert(path) {
             if (label && label !== "Actualités") {
                 updateBreadcrumb(label);
             } else if(label){
-                h1.outerHTML = "<h1> Actualités <span class='rss-actualites-btn'><a href='/rss/actualites.json' target='_blank' rel='noreferrer' title='Suivre les actualités par RSS - ouvre une nouvelle fenêtre' id='fr-button-:r2m:' class='fr-btn fr-btn--secondary fr-btn--icon-left fr-mb-2w' data-fr-js-button-actionee='true'> Suivre par RSS </a></span></h1>";
-                
+                h1.outerHTML = "<div style='display:flex; flex-direction:row; justify-content:space-between'> <h1> Actualités </h1> <span style='margin-top:0.5rem'><a type='button' class='fr-btn fr-btn--sm fr-icon-rss-line fr-btn--icon-left fr-btn--tertiary' href='/rss/actualites.json' title='Suivre les actualités par RSS' data-fr-js-button-actionee='true'>Flux RSS</a></span> </div>";
             }
             updateTitle(getDocumentTitle());
 
