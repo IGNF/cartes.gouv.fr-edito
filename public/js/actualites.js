@@ -104,8 +104,8 @@ function fetchAndInsert(path) {
                     <div class='fr-col'>
                         <h1>Actualités</h1>
                     </div>
-                    <div class='fr-col-auto'>
-                        <div style="margin: var(--title-spacing);">
+                    <div class='fr-col-auto fr-mb-3w'>
+                        <div>
                             <a type='button' class='fr-btn fr-btn--sm fr-icon-rss-line fr-btn--icon-left fr-btn--tertiary' href='/rss/actualites.json' title='Suivre les actualités par RSS' data-fr-js-button-actionee="true">Flux RSS</a>
                         </div>
                     </div>
