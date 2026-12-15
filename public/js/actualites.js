@@ -42,14 +42,14 @@ function getDocumentTitle() {
 
     let titre = document.getElementsByTagName("h1")[0].innerText;
 
-    if(titre != "Actualités") {
+    if (titre != "Actualités") {
         documentTitle = titre + " | Actualités";
     } else {
-        if(document.getElementsByClassName("fr-tag--dismiss").length) {
+        if (document.getElementsByClassName("fr-tag--dismiss").length) {
             let tag = document.getElementsByClassName("fr-tag--dismiss")[0].innerText;
-            documentTitle += " (thématique " + tag + ")"; 
+            documentTitle += " (thématique " + tag + ")";
         }
-        if(document.querySelector(".fr-pagination__link[aria-current^='page']")) {
+        if (document.querySelector(".fr-pagination__link[aria-current^='page']")) {
             documentTitle += " - " + document.querySelector(".fr-pagination__link[aria-current^='page']").title;
         }
     }
@@ -99,13 +99,19 @@ function fetchAndInsert(path) {
 
             if (label && label !== "Actualités") {
                 updateBreadcrumb(label);
-            } else if(label){
-                h1.outerHTML = "<div style='display:flex; flex-direction:row; justify-content:space-between'> <h1> Actualités </h1> <span style='margin-top:0.5rem'><a type='button' class='fr-btn fr-btn--sm fr-icon-rss-line fr-btn--icon-left fr-btn--tertiary' href='/rss/actualites.json' title='Suivre les actualités par RSS' data-fr-js-button-actionee='true'>Flux RSS</a></span> </div>";
+            } else if (label) {
+                h1.outerHTML = `<div class='fr-grid-row fr-grid-row--middle'>
+                    <div class='fr-col'>
+                        <h1>Actualités</h1>
+                    </div>
+                    <div class='fr-col-auto'>
+                        <div style="margin: var(--title-spacing);">
+                            <a type='button' class='fr-btn fr-btn--sm fr-icon-rss-line fr-btn--icon-left fr-btn--tertiary' href='/rss/actualites.json' title='Suivre les actualités par RSS' data-fr-js-button-actionee="true">Flux RSS</a>
+                        </div>
+                    </div>
+                </div>`;
             }
             updateTitle(getDocumentTitle());
-
-            
-
         } else {
             // Redirige vers la page d'accueil des actualités si le contenu n'est pas trouvé
             // => Jamais de 404 sur les actus
@@ -122,11 +128,11 @@ function fetchAndInsert(path) {
             }
         }
 
-         //event matomo
-            window._paq.push(["setDocumentTitle", "[Edito] " + getDocumentTitle()]);
-            window._paq.push(["setDoNotTrack", true]);
-            window._paq.push(['trackPageView']);
-            window._paq.push(['enableLinkTracking']);
+        //event matomo
+        window._paq.push(["setDocumentTitle", "[Edito] " + getDocumentTitle()]);
+        window._paq.push(["setDoNotTrack", true]);
+        window._paq.push(["trackPageView"]);
+        window._paq.push(["enableLinkTracking"]);
     });
 }
 
