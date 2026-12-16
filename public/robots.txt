@@ -8,3 +8,4 @@ Disallow: /aide/fr/partenaires/ign/carte-compagne-decouvertes/*
 
 Sitemap: https://cartes.gouv.fr/sitemap.xml
 Sitemap: https://cartes.gouv.fr/aide/plan-du-site.xml
+Sitemap: https://cartes.gouv.fr/rechercher-une-donnee/sitemap.xml
